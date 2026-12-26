@@ -1,0 +1,3 @@
+# Human review proposal: finite return barriers and logarithmic survivor obstruction
+
+Owner-side roadmap proposal only, not an upstream problem submission. Review reusable finite return-map/SCC lemmas, finite-set record-count/logarithm argument, exact progression composition and deterministic last-exit certificate. The mathematical convergence theorem remains conditional. See canonical packet and review status at https://github.com/ilakkmanoharan/FractalDynamicsAtlas/pull/48 and reserved DOI 10.5281/zenodo.25645028 (not yet published). No proof of cofinal barriers or unrestricted competing-cycle exclusion is asserted.
