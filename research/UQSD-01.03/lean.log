@@ -1,0 +1,11 @@
+2026-12-28T11:12:14Z
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+0df444a360eaa60ab8c11dca51a86af692955474
+'UQSD.left_right_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UQSD.right_left_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UQSD.disjoint_commutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UQSD.tensor_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UQSD.left_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UQSD.right_observable_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UQSD.remote_expectation_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+compiler exit: 0
